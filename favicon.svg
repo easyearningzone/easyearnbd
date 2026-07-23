@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="blueArrow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="goldCoin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+
+  <!-- Growth Chart Bars in background (adjusted spacing to fit layout) -->
+  <!-- Bar 1 (Orange) -->
+  <rect x="22" y="24" width="7" height="12" rx="1.5" fill="#f97316" />
+  <!-- Bar 2 (Yellow-Orange) -->
+  <rect x="33" y="18" width="7" height="18" rx="1.5" fill="#f59e0b" />
+  <!-- Bar 3 (Green) -->
+  <rect x="44" y="12" width="7" height="24" rx="1.5" fill="#22c55e" stroke="#15803d" stroke-width="0.5" />
+
+  <!-- Sweeping Royal Blue Arrow -->
+  <path d="M 16,35 C 28,32 50,22 68,14" fill="none" stroke="url(#blueArrow)" stroke-width="4.5" stroke-linecap="round" />
+  <polygon points="65,9 75,12 70,21" fill="url(#blueArrow)" />
+
+  <!-- Banknote Stack stacked slightly rotated -->
+  <path d="M 12,50 C 12,46 16,42 66,42 C 68,42 72,46 72,50 L 72,70 C 72,74 68,78 66,78 C 16,78 12,74 12,70 Z" fill="#15803d" stroke="#166534" stroke-width="2" />
+  <path d="M 15,53 C 15,50 18,46 63,46 C 65,46 68,50 68,53 L 68,67 C 68,70 65,74 63,74 C 18,74 15,70 15,67 Z" fill="#22c55e" stroke="#15803d" stroke-width="1.5" />
+  
+  <!-- Outer green dots for cash aesthetic -->
+  <circle cx="22" cy="60" r="3.5" fill="#15803d" opacity="0.6"/>
+  <circle cx="61" cy="60" r="3.5" fill="#15803d" opacity="0.6"/>
+
+  <!-- Golden central coin representing Taka standard -->
+  <circle cx="41" cy="60" r="11" fill="url(#goldCoin)" stroke="#ea580c" stroke-width="1.5" />
+  
+  <!-- Bengali Taka symbol '৳' -->
+  <text x="41.5" y="64.5" font-family="'Inter', system-ui, sans-serif" font-size="13" font-weight="900" fill="#ffffff" text-anchor="middle">৳</text>
+</svg>
